@@ -1,0 +1,10 @@
+{
+  "project": "hermes-test-repo",
+  "version": "1.0.0",
+  "author": "gorbenco03",
+  "created_by": "Hermes Agent",
+  "settings": {
+    "debug": false,
+    "language": "ro"
+  }
+}
